@@ -1,5 +1,5 @@
 ### Startup/Launching
-Once installed, you may launch the server from the "InsurgencyServer" executable located in the root directory of where you installed the server. The command line should include the starting map, the scenario and any other launch parameters. For example:
+Once you installed the server files, you may launch the server from the "InsurgencyServer" executable located in the root directory of where you installed the server. The command line should include the starting map, the scenario and any other launch parameters. For example:
 
 | Platform | Commandline |
 | --- | --- |
