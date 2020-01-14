@@ -14,3 +14,5 @@ Insurgency/Saved/Config/WindowsServer
 You can take a look at this configuration as an example:<br>
 https://github.com/zWolfi/INS_Sandstorm/tree/master/Insurgency/Saved/Config
 
+To find more configuration, you can take a look at the dump:<br>
+https://github.com/zWolfi/INS_Sandstorm/tree/master/Dumps
