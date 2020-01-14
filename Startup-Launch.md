@@ -31,8 +31,8 @@ The command-line arguments will always start with `-` symbol. You always have to
 | -Port=xxxx | The UDP port that game connections are made to |
 | -QueryPort=xxxx  | The port that Steam runs server queries on |
 | -mutators=Hardcore,FastMovement | Use mutator on startup. You can use more than one mutator, just separate them with comma with no space between them |
-| -AdminList=File | Set the admin list text file so those player connect to the game can use admin menu to kick player out or ban them (Replace File with your admin list file name) |
-| -MapCycle=File | Set the map cycle list that the server is going to use (Replace File with map cycle file name) |
+| -AdminList=File | Set the admin list text file so those player connect to the game can use admin menu to kick player out or ban them (Replace File with your admin list file name). [Click here to look at admin file example](https://github.com/zWolfi/INS_Sandstorm/blob/master/Insurgency/Config/Server/Admins.txt) |
+| -MapCycle=File | Set the map cycle list that the server is going to use (Replace File with map cycle file name). [Click here to look at mapcycle file example](https://github.com/zWolfi/INS_Sandstorm/blob/master/Insurgency/Config/Server/MapCycle.txt) |
 | -NoEAC | Disable EAC for server. Server will risk having cheating in game |
 | -GameStats | Enable server EXP gain |
 | -GSLTToken=xxxx | This is the token you get from https://steamcommunity.com/dev/managegameservers to have EXP gain working (Replace xxxx with your token) |
