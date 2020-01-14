@@ -1,6 +1,6 @@
 Welcome to the INS_Sandstorm wiki!
 
-This wiki will provides dedicated server information for Insurgency: Sandstorm
+This wiki will provide dedicated server information for Insurgency: Sandstorm
 
 Feel free to edit this wiki for the community.<br>
 You **must** understand how github wiki work. If not please don't edit anything.<br>
