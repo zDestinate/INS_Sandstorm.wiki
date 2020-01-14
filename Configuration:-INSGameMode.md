@@ -1,4 +1,6 @@
-`[/Script/Insurgency.INSGameMode]`
+```
+[/Script/Insurgency.INSGameMode]
+```
 
 | Variable | Default | Variable Type | Description |
 | --- | --- | --- | --- |
