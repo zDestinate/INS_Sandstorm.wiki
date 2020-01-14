@@ -1,4 +1,5 @@
 * [Home](https://github.com/zWolfi/INS_Sandstorm/wiki)
+* [Startup/Launch](https://github.com/zWolfi/INS_Sandstorm/wiki/Startup-Launch)
 * [Configuration](https://github.com/zWolfi/INS_Sandstorm/wiki/Configuration)
   * [Mutators](https://github.com/zWolfi/INS_Sandstorm/wiki/Configuration:-Mutators)
   * [INSGameMode](https://github.com/zWolfi/INS_Sandstorm/wiki/Configuration:-INSGameMode)
