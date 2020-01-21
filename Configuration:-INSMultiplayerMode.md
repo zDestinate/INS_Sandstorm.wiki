@@ -8,3 +8,4 @@
 | bHandleDedicatedServerReplays | False | Bool | Use dedicated server replay in your server |
 | GameStartingIntermissionTime | 5 | Int | The additional time to wait for additional players during the starting intermission |
 | PreRoundTime | 10 | Int | Time from truck drive to exit. put on PreRoundTime=0 to disable and have drivable vehicles |
+| bAllowThirdPersonSpectate |  | Int | disable 3rd person spectator mode |
