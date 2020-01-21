@@ -5,3 +5,11 @@
 | Variable | Default | Variable Type | Description |
 | --- | --- | --- | --- |
 | DefendTimer | 90 | Int | Time to defend against counter attack with small player team |
+| DefendTimerFinal | 180 | Int | The Extend duration of counter attack by this on the final point |
+| RespawnDPR | 0.1 | Float | Dead player ratio that must be reached before respawning the enemy team |
+| RespawnDelay | 20 | Int | Bot respawn delay |
+| PostCaptureRushTimer | 30 | Int | Time bots will rush the cache after destruction |
+| CounterAttackRespawnDPR | 0.2 | Float | Dead player ratio that must be reached before respawning the bot team during a
+counter-attack |
+
+
