@@ -9,4 +9,4 @@
 | GameStartingIntermissionTime | 5 | Int | The additional time to wait for additional players during the starting intermission |
 | PreRoundTime | 10 | Int | Time from truck drive to exit. put on PreRoundTime=0 to disable and have drivable vehicles |
 | bAllowThirdPersonSpectate | True | Int | option to disable 3rd person spectator mode |
-| DroppedWeaponLifespan| 90 | bool | Amount of time in seconds before weapon on group dissapear |
+| DroppedWeaponLifespan| 90 | Int | Amount of time in seconds before weapon on group dissapear |
