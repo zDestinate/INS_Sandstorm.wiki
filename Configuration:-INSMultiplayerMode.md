@@ -10,3 +10,4 @@
 | PreRoundTime | 10 | Int | Time from truck drive to exit. put on PreRoundTime=0 to disable and have drivable vehicles |
 | bAllowThirdPersonSpectate | True | Bool | option to disable 3rd person spectator mode |
 | DroppedWeaponLifespan| 90 | Int | Amount of time in seconds before weapon on group dissapear |
+| bAllowFriendlyFire | False | Bool | allow or disable friendly fire. |
