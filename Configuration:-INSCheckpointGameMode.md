@@ -10,5 +10,7 @@
 | RespawnDelay | 20 | Int | Bot respawn delay |
 | PostCaptureRushTimer | 30 | Int | Time bots will rush the cache after destruction |
 | CounterAttackRespawnDPR | 0.2 | Float | Dead player ratio that must be reached before respawning bots |
+| CounterAttackRespawnDelay | 20 | Int | Bot respawn delay during counter-attack |
+| ObjectiveTotalEnemyRespawnMultiplierMin | 1 | Int | 1 Multiplier of bots to respawn with minimum player count
 
 
